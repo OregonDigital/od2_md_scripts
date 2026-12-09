@@ -1,0 +1,12 @@
+fixes:
+  - type: enforce_string
+    column: license
+  # fix location using http over https
+  - type: regex_replace
+    column: location
+    # select the start of the geonames url
+    pattern: '^http://'
+    # replace http with https, keeping the rest of the url intact
+    replacement: 'https://'
+  - type: enforce_string
+    column: accessibility_feature
