@@ -10,9 +10,6 @@ file:
     which: item
   - identifier_file_match: ['.tif']
     which: item
-format:
-  - string: https://w3id.org/spar/mediatype/image/tiff
-    which: item
 full_size_download_allowed:
   - string: '0'
     which: all
@@ -43,10 +40,10 @@ rights_holder:
   - string: Graham, Tyler B.
     which: all
 rights_note:
-  - string: All rights reserved by Graham, Tyler B., send any requests for reuse to Graham, Tyler B.
+  - string: All rights reserved by Tyler B. Graham, send any requests for reuse to Tyler B. Graham.
     which: all
 rights_statement:
-  - string: https://rightsstatements.org/vocab/InC/1.0/
+  - string: http://rightsstatements.org/vocab/InC/1.0/
     which: all
 subject:
   - regex: ^(?:http:\/\/id\.loc\.gov\/authorities\/subjects\/sh\d{1,15}|http:\/\/opaquenamespace\.org\/ns\/people\/[-_A-Za-z\d]+)$
