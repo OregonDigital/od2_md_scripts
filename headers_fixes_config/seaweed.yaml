@@ -53,7 +53,7 @@ visibility:
 full_size_download_allowed:
   - string: '0' # unclear why integers must be quoted
     which: all
-accessibilityFeature:
+accessibility_feature:
   - string: alternativeText
     which: all
 accessibility_summary: ~
